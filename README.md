@@ -1,8 +1,8 @@
-# Clash 客户端下载 (2025年11月更新)
+# Clash 客户端下载 (2026年2月更新)
 
 欢迎来到 Clash 客户端导航！本页面为您汇总了各类 Clash 客户端，包含活跃更新项目和已停更项目，方便您查找和选择适合的工具。
 
-
+如果项目对您有帮助欢迎Star支持一下！
 
 <h2 style="color: #172b4d; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-top: 30px;">⭐ 推荐机场 <a href='https://t.polarisnet.cloud/#/register?code=G53csTkQ'>PolarisNet</a> </h2>
 
